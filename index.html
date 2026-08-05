@@ -3,39 +3,443 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SpaceMiner</title>
+<title>SpaceMiner — Privacy Policy, Terms of Service &amp; Support</title>
+<meta name="description" content="Privacy Policy, Terms of Service, and player support for SpaceMiner, the idle space-mining game.">
 <style>
-  :root { color-scheme: dark; }
+  :root {
+    --deep-space: #080814;
+    --void-panel: #10101c;
+    --panel-border: rgba(255,255,255,0.08);
+    --plasma-cyan: #29edff;
+    --quantum-purple: #ad6bff;
+    --shimmer-gold: #ffd140;
+    --ember-orange: #ff8f29;
+    --credit-green: #59ed8c;
+    --danger-red: #ff4d5e;
+    --text-primary: #f2f4f8;
+    --text-secondary: rgba(242,244,248,0.68);
+    --text-tertiary: rgba(242,244,248,0.42);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
   body {
-    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
-    align-items: center; justify-content: center; text-align: center;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: radial-gradient(circle at 50% 20%, #12123a 0%, #05050f 70%);
-    color: #fff; padding: 24px;
+    margin: 0;
+    background: var(--deep-space);
+    background-image:
+      radial-gradient(circle at 15% 8%, rgba(173,107,255,0.16), transparent 45%),
+      radial-gradient(circle at 85% 0%, rgba(41,237,255,0.12), transparent 40%),
+      radial-gradient(circle at 50% 100%, rgba(255,209,64,0.06), transparent 50%);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
   }
-  h1 {
-    font-size: 2.2rem; margin-bottom: 4px;
-    background: linear-gradient(90deg, #4fd1ff, #a78bfa);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
+
+  a { color: var(--plasma-cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
   }
-  p.tag { color: #9aa0b4; margin-top: 0; }
-  nav { margin-top: 32px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
-  a {
-    color: #4fd1ff; text-decoration: none; padding: 10px 20px;
-    border: 1px solid rgba(79,209,255,0.4); border-radius: 999px;
-    transition: background 0.15s;
+
+  /* Header */
+  header.hero {
+    padding: 64px 20px 40px;
+    text-align: center;
+    border-bottom: 1px solid var(--panel-border);
+    margin-bottom: 8px;
   }
-  a:hover { background: rgba(79,209,255,0.12); }
-  footer { margin-top: 48px; color: #565a6e; font-size: 0.8rem; }
+
+  .logo-mark {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 18px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    background: radial-gradient(circle at 35% 30%, rgba(41,237,255,0.35), rgba(8,8,20,0.9));
+    border: 1px solid rgba(41,237,255,0.4);
+    box-shadow: 0 0 40px rgba(41,237,255,0.25);
+  }
+
+  header.hero h1 {
+    margin: 0 0 8px;
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--plasma-cyan), var(--quantum-purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  header.hero p.tagline {
+    margin: 0 auto;
+    max-width: 520px;
+    color: var(--text-secondary);
+    font-size: 15px;
+  }
+
+  /* Sticky nav */
+  nav.tabs {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 14px 20px;
+    background: rgba(8,8,20,0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--panel-border);
+    flex-wrap: wrap;
+  }
+
+  nav.tabs a {
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+  }
+
+  nav.tabs a:hover {
+    color: var(--text-primary);
+    text-decoration: none;
+    border-color: var(--panel-border);
+    background: rgba(255,255,255,0.04);
+  }
+
+  main { padding-top: 36px; }
+
+  section.doc {
+    margin-bottom: 56px;
+    scroll-margin-top: 74px;
+  }
+
+  section.doc > .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--panel-border);
+  }
+
+  section.doc > .section-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+
+  section.doc > .section-header .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-tertiary);
+  }
+
+  .updated {
+    font-size: 12px;
+    color: var(--text-tertiary);
+    margin: -12px 0 24px;
+  }
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 28px 0 10px;
+    color: var(--text-primary);
+  }
+
+  h3 .num {
+    display: inline-block;
+    min-width: 22px;
+    color: var(--plasma-cyan);
+  }
+
+  p, li { color: var(--text-secondary); font-size: 14.5px; }
+
+  ul, ol { padding-left: 22px; margin: 10px 0; }
+  li { margin-bottom: 6px; }
+
+  strong { color: var(--text-primary); }
+
+  .callout {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--panel-border);
+    border-left: 3px solid var(--plasma-cyan);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 18px 0;
+    font-size: 14px;
+  }
+
+  .callout.warn { border-left-color: var(--danger-red); }
+  .callout.gold { border-left-color: var(--shimmer-gold); }
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: rgba(255,255,255,0.06);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-size: 13px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 13.5px;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--panel-border);
+    color: var(--text-secondary);
+  }
+
+  th {
+    color: var(--text-primary);
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  /* Support */
+  .support-panel {
+    background: rgba(255,255,255,0.025);
+    border: 1px solid var(--panel-border);
+    border-radius: 18px;
+    padding: 28px;
+  }
+
+  .mail-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #051014;
+    background: linear-gradient(135deg, var(--plasma-cyan), #7de9ff);
+    box-shadow: 0 0 24px rgba(41,237,255,0.35);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+
+  .mail-button:hover {
+    text-decoration: none;
+    box-shadow: 0 0 32px rgba(41,237,255,0.5);
+  }
+
+  .mail-button:active { transform: scale(0.98); }
+
+  .support-panel h3 { margin-top: 28px; }
+  .support-panel h3:first-of-type { margin-top: 32px; }
+
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-tertiary);
+    font-size: 12.5px;
+    border-top: 1px solid var(--panel-border);
+  }
+
+  footer a { color: var(--text-secondary); }
+
+  ::selection { background: rgba(41,237,255,0.3); }
+
+  @media (max-width: 600px) {
+    header.hero { padding: 48px 16px 32px; }
+    .support-panel { padding: 20px; }
+    nav.tabs { gap: 4px; padding: 12px; }
+    nav.tabs a { padding: 7px 12px; font-size: 12.5px; }
+  }
 </style>
 </head>
 <body>
+
+<header class="hero">
+  <div class="logo-mark">⛏️</div>
   <h1>SpaceMiner</h1>
-  <p class="tag">An idle mining game for iOS.</p>
-  <nav>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="support.html">Support</a>
-  </nav>
-  <footer>&copy; 2026 SpaceMiner</footer>
+  <p class="tagline">Privacy Policy, Terms of Service, and player support — all in one place.</p>
+</header>
+
+<nav class="tabs" aria-label="Page sections">
+  <a href="#privacy">Privacy Policy</a>
+  <a href="#terms">Terms of Service</a>
+  <a href="#support">Support</a>
+</nav>
+
+<main class="wrap">
+
+  <!-- ============================= PRIVACY POLICY ============================= -->
+  <section id="privacy" class="doc">
+    <div class="section-header">
+      <h2>Privacy Policy</h2>
+      <span class="eyebrow">SpaceMiner</span>
+    </div>
+    <p class="updated">Effective date: <strong>August 4, 2026</strong></p>
+
+    <p>This Privacy Policy explains what information SpaceMiner ("the App," "we," "us") collects, how it's used, and the choices you have. We built SpaceMiner to keep your data footprint as small as possible: your progress lives on your device, and we don't collect your name, email address, or any other directly-identifying personal information.</p>
+
+    <h3><span class="num">1.</span>Information We Collect</h3>
+
+    <p><strong>Device advertising identifiers (via Google AdMob).</strong> SpaceMiner displays ads through Google AdMob to support free play. AdMob and its advertising partners may collect your device's advertising identifier (IDFA on iOS) and related technical data (device type, operating system version, coarse location derived from IP, ad interaction data) to serve and measure ads. If you grant App Tracking Transparency permission, some of this data may be used to personalize the ads you see; if you decline, you'll still see ads, but they'll be less tailored to you. You can review or withdraw this permission at any time in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong> on your device, or reset your advertising identifier in <strong>Settings &gt; Privacy &amp; Security &gt; Apple Advertising</strong>.</p>
+
+    <p><strong>Local device storage.</strong> Your game progress — minerals, credits, Dark Matter, Cosmic Shards, upgrade levels, and settings — is stored locally on your device only. It is never transmitted to us or to any server we control. If you delete the app or use the in-app "Reset Progress" option, this data is permanently erased.</p>
+
+    <p><strong>In-app purchases.</strong> Purchases are processed entirely by Apple through StoreKit. We never see or store your payment details (card numbers, billing address, Apple ID password) — Apple handles that directly under its own privacy policy.</p>
+
+    <p><strong>Support correspondence.</strong> If you email us for support, we collect only what you choose to include in that email — typically your email address and message. We use this solely to investigate and resolve your issue, and retain it only as long as reasonably needed to do so.</p>
+
+    <div class="callout">
+      <strong>What we do <em>not</em> collect:</strong> your real name, home address, phone number, government ID, or payment information. We do not require account creation, and we do not build a persistent profile tied to your real-world identity.
+    </div>
+
+    <h3><span class="num">2.</span>How We Use Information</h3>
+    <ul>
+      <li>To display and measure advertising through Google AdMob.</li>
+      <li>To process in-app purchases through Apple's StoreKit.</li>
+      <li>To respond to support requests you send us.</li>
+      <li>To diagnose crashes and technical issues, using aggregated, non-identifying diagnostic data where applicable.</li>
+    </ul>
+
+    <h3><span class="num">3.</span>Third-Party Services</h3>
+    <p>SpaceMiner relies on the following third parties, each governed by its own privacy policy:</p>
+    <table>
+      <tr><th>Service</th><th>Purpose</th><th>Policy</th></tr>
+      <tr><td>Google AdMob</td><td>In-app advertising</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+      <tr><td>Apple StoreKit</td><td>In-app purchases</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></td></tr>
+    </table>
+
+    <h3><span class="num">4.</span>Children's Privacy</h3>
+    <p>SpaceMiner is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information (for example, through the support form), please contact us using the details below and we will delete it.</p>
+
+    <h3><span class="num">5.</span>Data Security</h3>
+    <p>Your save data is stored locally and protected with an integrity signature to detect tampering or corruption — it is not designed as an encrypted vault against a determined attacker with access to your device, and no method of storage is 100% secure. We recommend keeping your device's operating system up to date.</p>
+
+    <h3><span class="num">6.</span>Your Rights &amp; Choices</h3>
+    <p>Depending on where you live, you may have rights under laws like the GDPR (EEA/UK) or CCPA (California) to access, correct, or request deletion of personal data we hold about you. Since we don't collect account-linked personal data beyond what you voluntarily send us via support, most of these rights are already exercised by simply not contacting us, or by asking us to delete a prior support message. To make a request, use the contact details in Section 8.</p>
+
+    <h3><span class="num">7.</span>Changes to This Policy</h3>
+    <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the effective date above. Continued use of the app after changes take effect constitutes acceptance of the revised policy.</p>
+
+    <h3><span class="num">8.</span>Contact Us</h3>
+    <p>Questions about this Privacy Policy can be sent to <a href="mailto:braxtonchandlerr@gmail.com">braxtonchandlerr@gmail.com</a>.</p>
+  </section>
+
+  <!-- ============================= TERMS OF SERVICE ============================= -->
+  <section id="terms" class="doc">
+    <div class="section-header">
+      <h2>Terms of Service</h2>
+      <span class="eyebrow">SpaceMiner</span>
+    </div>
+    <p class="updated">Effective date: <strong>August 4, 2026</strong></p>
+
+    <p>These Terms of Service ("Terms") govern your use of SpaceMiner. By downloading, installing, or playing SpaceMiner, you agree to these Terms. If you do not agree, please do not use the app.</p>
+
+    <h3><span class="num">1.</span>License to Use</h3>
+    <p>We grant you a limited, non-exclusive, non-transferable, revocable license to install and use SpaceMiner on devices you own or control, for your personal, non-commercial entertainment, subject to these Terms and Apple's standard End User License Agreement.</p>
+
+    <h3><span class="num">2.</span>Virtual Currency</h3>
+    <p>SpaceMiner includes virtual in-game currencies and resources, including <strong>Credits</strong>, <strong>Dark Matter</strong>, and <strong>Cosmic Shards</strong> (collectively, "Virtual Currency").</p>
+    <div class="callout gold">
+      <ul style="margin:0;">
+        <li>Virtual Currency has <strong>no real-world monetary value</strong> and is not redeemable for cash or any other tangible value, under any circumstance.</li>
+        <li>Virtual Currency is <strong>non-refundable</strong> and non-transferable between accounts, devices, or players.</li>
+        <li>Virtual Currency is licensed to you, not sold — you have no ownership interest, property right, or other legal interest in it.</li>
+        <li>We may adjust, rebalance, or reset Virtual Currency balances or earn rates in connection with game updates, bug fixes, or anti-cheat enforcement.</li>
+      </ul>
+    </div>
+
+    <h3><span class="num">3.</span>In-App Purchases</h3>
+    <p>Some Virtual Currency and permanent upgrades may be purchased with real money through Apple's In-App Purchase system. All purchases are billed and processed by Apple, subject to Apple's own terms and refund policies. Refund requests must be made directly to Apple through <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> — we do not have the ability to process refunds directly and, except where required by applicable law, all sales are final.</p>
+
+    <h3><span class="num">4.</span>Prohibited Conduct</h3>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Cheat, exploit bugs, or use unauthorized third-party software (including jailbreak/root tools, memory editors, or save-file editors) to modify, forge, or tamper with locally stored save data or Virtual Currency balances;</li>
+      <li>Attempt to reverse-engineer, decompile, or extract the app's code or assets except as permitted by applicable law;</li>
+      <li>Interfere with the app's normal operation, security measures, or anti-tampering protections;</li>
+      <li>Use the app for any unlawful purpose or in a way that infringes the rights of others.</li>
+    </ul>
+    <div class="callout warn">
+      Save data found to be tampered with may be reset, and access to the app may be limited, at our discretion, without compensation for any lost Virtual Currency or progress.
+    </div>
+
+    <h3><span class="num">5.</span>Age Requirement</h3>
+    <p>You must be at least 13 years old to use SpaceMiner, or the applicable minimum age of digital consent in your jurisdiction. If you are under the age of majority where you live, you confirm that a parent or legal guardian has reviewed and agreed to these Terms on your behalf.</p>
+
+    <h3><span class="num">6.</span>Intellectual Property</h3>
+    <p>SpaceMiner, including its design, artwork, code, and all related trademarks, is owned by Braxton Chandler and protected by intellectual property laws. Nothing in these Terms transfers any ownership rights to you.</p>
+
+    <h3><span class="num">7.</span>Disclaimer of Warranties</h3>
+    <p>SpaceMiner is provided "as is" and "as available," without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not guarantee the app will be uninterrupted, error-free, or that ad fill or Virtual Currency balances will always be available.</p>
+
+    <h3><span class="num">8.</span>Limitation of Liability</h3>
+    <p>To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages arising from your use of the app, including loss of Virtual Currency, save data, or progress, even if advised of the possibility of such damages.</p>
+
+    <h3><span class="num">9.</span>Termination</h3>
+    <p>We may suspend or terminate your access to SpaceMiner at any time, with or without cause, including for violation of these Terms. You may stop using the app at any time by deleting it from your device.</p>
+
+    <h3><span class="num">10.</span>Governing Law</h3>
+    <p>These Terms are governed by the laws of the State of Kansas, United States, without regard to conflict-of-law principles, except where applicable consumer protection law provides otherwise.</p>
+
+    <h3><span class="num">11.</span>Changes to These Terms</h3>
+    <p>We may update these Terms from time to time. Continued use of the app after an update takes effect constitutes acceptance of the revised Terms.</p>
+
+    <h3><span class="num">12.</span>Contact Us</h3>
+    <p>Questions about these Terms can be sent to <a href="mailto:braxtonchandlerr@gmail.com">braxtonchandlerr@gmail.com</a>.</p>
+  </section>
+
+  <!-- ============================= SUPPORT ============================= -->
+  <section id="support" class="doc">
+    <div class="section-header">
+      <h2>Support</h2>
+      <span class="eyebrow">We're here to help</span>
+    </div>
+    <p>Running into a bug, a purchase issue, or something not adding up? Email me directly — I read every message.</p>
+
+    <div class="support-panel">
+      <a class="mail-button" href="mailto:braxtonchandlerr@gmail.com?subject=SpaceMiner%20Support">
+        ✉️ braxtonchandlerr@gmail.com
+      </a>
+
+      <h3 style="margin-top:32px;">Restoring a purchase</h3>
+      <p>Open SpaceMiner, go to the Black Market tab, and tap <strong>Restore Purchases</strong> near the bottom. This re-syncs any non-consumable purchases (like the Infinite Fuel Pass) tied to your Apple ID — no need to buy it again on a new device.</p>
+
+      <h3>Resetting your progress</h3>
+      <p>Go to <strong>Settings</strong> and tap <strong>Reset Progress</strong>. This permanently erases your local save — minerals, credits, and upgrades — and can't be undone.</p>
+
+      <h3>Ads not showing, or something else broken</h3>
+      <p>Email me with a short description of what happened and your device model — that's usually enough to track it down.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Braxton Chandler. SpaceMiner and all related marks are property of their respective owner.</p>
+  <p><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms of Service</a> · <a href="#support">Support</a></p>
+</footer>
+
 </body>
 </html>
